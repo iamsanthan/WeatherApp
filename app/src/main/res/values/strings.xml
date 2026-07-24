@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Weather</string>
+    <string name="temperature">Temperature</string>
+    <string name="feels_like">Feels like</string>
+    <string name="humidity">Humidity</string>
+    <string name="uv_index">UV Index</string>
+    <string name="wind">Wind</string>
+    <string name="visibility">Visibility</string>
+    <string name="sunrise">Sunrise</string>
+    <string name="sunset">Sunset</string>
+    <string name="cloud_cover">Cloud cover</string>
+    <string name="daily_forecast">15 Day Forecast</string>
+    <string name="enter_location">Enter Location</string>
+    <string name="location_hint">City, State or ZIP</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="error_no_network">No network connection available</string>
+    <string name="error_location_not_found">Location not found</string>
+    <string name="error_loading_data">Error loading weather data</string>
+    <string name="feature_not_implemented">Feature Not Implemented</string>
+    <string name="morning">Morning</string>
+    <string name="afternoon">Afternoon</string>
+    <string name="evening">Evening</string>
+    <string name="night">Night</string>
+    <string name="high_low">High / Low</string>
+    <string name="description">Description</string>
+    <string name="precip_prob">Precip</string>
+    <string name="today">Today</string>
+</resources>
